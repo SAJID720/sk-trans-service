@@ -1,0 +1,5 @@
+{
+  "name": "S K Trans Service",
+  "description": "An elegant and modern ticket booking application powered by the Gemini API to generate routes and schedules dynamically. Users can search for routes, select seats, and confirm their booking in a seamless interface.",
+  "requestFramePermissions": []
+}
